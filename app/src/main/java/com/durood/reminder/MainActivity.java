@@ -2,7 +2,9 @@ package com.durood.reminder;
 
 import android.app.Activity;
 import android.content.Intent;
-import android.os.Bundle;\nimport android.os.Build;\nimport android.content.pm.PackageManager;
+import android.os.Bundle;
+import android.os.Build;
+import android.content.pm.PackageManager;
 import android.provider.Settings;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
