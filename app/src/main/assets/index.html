@@ -1,14 +1,31 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f4f7f2;color:#183b2e;font-family:system-ui,sans-serif}
-main{max-width:520px;margin:auto;padding:28px 20px}.hero{background:#176b50;color:white;border-radius:24px;padding:28px 22px;text-align:center}
-h1{font-size:27px;margin:0 0 8px}.arabic{font-size:29px;line-height:1.8;margin:16px 0}
+:root{color-scheme:light;--forest:#0b3d30;--emerald:#12664f;--gold:#d9bd79;--cream:#fff9e9}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f7f2;color:#183b2e;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:520px;margin:auto;padding:24px 18px 36px}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#247d61 0%,transparent 56%),linear-gradient(145deg,#0b4939 0%,#0c6049 48%,#07382d 100%);color:#fffaf0;border:1px solid rgba(226,203,145,.48);border-radius:30px;padding:30px 23px 28px;text-align:center;box-shadow:0 16px 36px rgba(8,55,40,.20),inset 0 1px 0 rgba(255,255,255,.15)}
+.hero:before,.hero:after{content:"✧";position:absolute;z-index:-1;color:rgba(232,207,145,.24);font-size:112px;line-height:1;font-family:serif}.hero:before{top:-25px;left:-15px;transform:rotate(-18deg)}.hero:after{right:-13px;bottom:-32px;transform:rotate(18deg)}
+.hero-kicker{display:flex;align-items:center;justify-content:center;gap:10px;color:#e8d5a3;font-size:11px;font-weight:750;letter-spacing:2.8px;text-transform:uppercase}.hero-kicker:before,.hero-kicker:after{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,#d9bd79)}.hero-kicker:after{transform:scaleX(-1)}
+h1{font-size:27px;line-height:1.35;margin:14px 0 0;font-weight:750;letter-spacing:.1px;color:#fffdf6}
+.hero-title-ar{font-family:"Noto Naskh Arabic", "Noto Serif Arabic",serif;font-size:21px;color:#f0dfb6;font-weight:600;direction:rtl;margin-top:2px}
+.hero-rule{height:1px;width:76px;margin:19px auto 17px;background:linear-gradient(90deg,transparent,#d9bd79,transparent)}
+.arabic{font-family:"Noto Naskh Arabic","Noto Serif Arabic",serif;font-size:clamp(29px,7.5vw,36px);font-weight:600;line-height:2.05;letter-spacing:0;text-align:center;color:#fff9e9;text-shadow:0 2px 14px rgba(0,0,0,.16);margin:8px 0 13px;padding:0 2px}
+.hero-translation{font-size:14px;line-height:1.8;color:#e8f0e9;max-width:340px;margin:0 auto}.hero-blessing{margin-top:16px;color:#e4cc91;font-size:12px;letter-spacing:.6px}
 p{line-height:1.55}.card{background:white;border-radius:18px;padding:18px;margin-top:16px;box-shadow:0 3px 16px #163d2910}
 .row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #e7eee8}.row:last-child{border:0}
 button{border:0;border-radius:13px;padding:14px 18px;background:#176b50;color:white;font-weight:650;font-size:15px;margin:5px}
 .secondary{background:#e4eee7;color:#176b50}.small{font-size:13px;color:#597267}
 </style></head><body><main>
-<div class="hero"><h1>Durood – درود شریف</h1><div class="arabic" dir="rtl">اللهم صل على محمد وعلى آل محمد</div><p>Your chosen recitation, played with love and respect.</p></div>
+<div class="hero">
+  <div class="hero-kicker">BLESSINGS &amp; PEACE</div>
+  <h1>Durood</h1>
+  <div class="hero-title-ar" lang="ar" dir="rtl">دُرُودِ شَرِيف</div>
+  <div class="hero-rule"></div>
+  <div class="arabic" lang="ar" dir="rtl">اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ</div>
+  <p class="hero-translation">O Allah, send blessings upon Muhammad and upon the family of Muhammad.</p>
+  <div class="hero-blessing" lang="ar" dir="rtl">صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ</div>
+</div><p>Your chosen recitation, played with love and respect.</p></div>
 <div class="card"><h3>Automatic playback</h3>
 <div class="row"><span>When phone is unlocked</span><input id="unlock" type="checkbox" onchange="save()"></div>
 <div class="row"><span>When another app opens</span><input id="apps" type="checkbox" onchange="save()"></div>
