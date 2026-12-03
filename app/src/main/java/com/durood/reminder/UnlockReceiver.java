@@ -4,14 +4,17 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 
+/** Plays the recitation only when Android reports that the user unlocked the phone. */
 public class UnlockReceiver extends BroadcastReceiver {
     @Override
     public void onReceive(Context context, Intent intent) {
+        if (intent == null || !Intent.ACTION_USER_PRESENT.equals(intent.getAction())) {
+            return;
+        }
         if (!context.getSharedPreferences("durood", Context.MODE_PRIVATE)
                 .getBoolean("unlock", true)) {
             return;
         }
-        // Use the same auto-trigger gate as accessibility app-open events.
         Intent play = new Intent(context, DuroodAudioService.class)
                 .setAction("AUTO_PLAY");
         try {
